@@ -1,4 +1,3 @@
 window.DABA_CONFIG = {
-  // Paste your game URL between these quotation marks.
-  gameUrl: ""
+  gameUrl: "https://xyzdbawin.com/download/JIDIY3785963"
 };
