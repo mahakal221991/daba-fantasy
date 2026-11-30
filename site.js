@@ -21,7 +21,9 @@ document.querySelectorAll("[data-image]").forEach((slot) => {
     img.hidden = false;
     fallback.hidden = true;
   });
-  img.src = slot.dataset.image;
+  img.src = slot.classList.contains("page-hero-image")
+  ? "images/home.webp"
+  : slot.dataset.image;
 });
 document.querySelectorAll(".mobile nav a").forEach((link) => {
   link.addEventListener("click", () => { link.closest("details").open = false; });
