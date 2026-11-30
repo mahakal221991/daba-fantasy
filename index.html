@@ -9,20 +9,36 @@
 <script src="assets/config.js" defer></script>
 <script src="assets/site.js" defer></script>
 <style>
-  .home-banner-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-    gap: 12px;
-    max-width: 1100px;
-    margin: 16px auto;
-    padding: 0 16px;
-  }
+  @media (max-width: 700px) {
+    main .guide-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 34%);
+      gap: 10px;
+      align-items: start;
+    }
 
-  .home-banner-gallery img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 12px;
+    main .guide-copy {
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+
+    main .guide-copy .table-box {
+      overflow-x: auto;
+    }
+
+    main .guide-row > .guide-art {
+      position: static;
+      width: 100%;
+      min-width: 0;
+      min-height: 0;
+      margin: 0;
+    }
+
+    main .guide-art img:not([hidden]) {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
   }
 </style>
 </head>
@@ -48,18 +64,6 @@
     </div>
   </div>
 </header>
-
-<nav class="home-banner-gallery" aria-label="Daba Fantasy guide sections">
-  <a href="#overview"><img src="images/home-overview.webp" alt="Daba Fantasy Overview" width="1254" height="1254"></a>
-  <a href="#about"><img src="images/home-about.webp" alt="What Is Daba Fantasy?" width="1254" height="1254"></a>
-  <a href="#highlights"><img src="images/home-highlights.webp" alt="Daba Fantasy Highlights" width="1254" height="1254"></a>
-  <a href="#download"><img src="images/home-download.webp" alt="How to Download the Daba Fantasy APK" width="1254" height="1254"></a>
-  <a href="#teams"><img src="images/home-teams.webp" alt="How Daba Fantasy Works" width="1254" height="1254"></a>
-  <a href="#payments"><img src="images/home-payments.webp" alt="Deposit and Withdrawal" width="1254" height="1254"></a>
-  <a href="#features"><img src="images/home-features.webp" alt="Daba Fantasy Features" width="1254" height="1254"></a>
-  <a href="#faq"><img src="images/home-faq.webp" alt="Daba Fantasy Frequently Asked Questions" width="1254" height="1254"></a>
-  <a href="#disclaimer"><img src="images/home-disclaimer.webp" alt="Daba Fantasy Disclaimer" width="1254" height="1254"></a>
-</nav>
 
 <main id="top">
   <section class="hero home-hero">
@@ -96,7 +100,7 @@
         <p><a href="download-guide.html">Download Guide</a></p>
       </div>
       <div class="image-slot guide-art" data-image="images/home-overview.webp">
-        <img hidden alt="Cricket bat and ball in a floodlit stadium"><span>Cricket bat and ball in a floodlit stadium</span>
+        <img hidden alt="Daba Fantasy Overview banner"><span>Daba Fantasy Overview banner</span>
       </div>
     </div>
   </section>
@@ -109,7 +113,7 @@
         <p>In a typical fantasy cricket format, you pick a virtual squad from real players taking part in a scheduled match. Your team earns points based on what those players do in the actual game and the rules of the contest. A batter might earn points for runs, a bowler for wickets and a fielder for a catch. The specific values and restrictions can vary by platform and match format.</p>
       </div>
       <div class="image-slot guide-art" data-image="images/home-about.webp">
-        <img hidden alt="Cricket bat and ball in a floodlit stadium"><span>Cricket bat and ball in a floodlit stadium</span>
+        <img hidden alt="What Is Daba Fantasy banner"><span>What Is Daba Fantasy banner</span>
       </div>
     </div>
   </section>
@@ -127,7 +131,7 @@
         <p><a href="#teams">Build a Team</a></p>
       </div>
       <div class="image-slot guide-art" data-image="images/home-highlights.webp">
-        <img hidden alt="Overhead view of a cricket ground with player markers"><span>Overhead view of a cricket ground with player markers</span>
+        <img hidden alt="Daba Fantasy Highlights banner"><span>Daba Fantasy Highlights banner</span>
       </div>
     </div>
   </section>
@@ -146,7 +150,7 @@
         <p><a href="#account">Registration &amp; Login</a></p>
       </div>
       <div class="image-slot guide-art" data-image="images/home-download.webp">
-        <img hidden alt="Smartphone with a downward arrow"><span>Smartphone with a downward arrow</span>
+        <img hidden alt="Daba Fantasy APK download guide banner"><span>Daba Fantasy APK download guide banner</span>
       </div>
     </div>
   </section>
@@ -164,7 +168,7 @@
         <p><a href="deposit-withdrawal-guide.html">Deposit &amp; Withdrawal</a></p>
       </div>
       <div class="image-slot guide-art" data-image="images/home-teams.webp">
-        <img hidden alt="Overhead view of a cricket ground with player markers"><span>Overhead view of a cricket ground with player markers</span>
+        <img hidden alt="How Daba Fantasy Works banner"><span>How Daba Fantasy Works banner</span>
       </div>
     </div>
   </section>
@@ -178,7 +182,7 @@
         <p>If the publisher lists payment features, review the eligibility, verification, minimum amounts and applicable fees in the published terms. If a transaction is pending, use the publisher’s support channel and your transaction reference.</p>
       </div>
       <div class="image-slot guide-art" data-image="images/home-payments.webp">
-        <img hidden alt="Phone and shield symbol for account access"><span>Phone and shield symbol for account access</span>
+        <img hidden alt="Deposit and Withdrawal banner"><span>Deposit and Withdrawal banner</span>
       </div>
     </div>
   </section>
@@ -204,7 +208,7 @@
         </div>
       </div>
       <div class="image-slot guide-art" data-image="images/home-features.webp">
-        <img hidden alt="Cricket ball and a stylized scoring display"><span>Cricket ball and a stylized scoring display</span>
+        <img hidden alt="Daba Fantasy Features banner"><span>Daba Fantasy Features banner</span>
       </div>
     </div>
   </section>
@@ -234,7 +238,7 @@
         </div>
       </div>
       <div class="image-slot guide-art" data-image="images/home-faq.webp">
-        <img hidden alt="Question mark beside a cricket ball"><span>Question mark beside a cricket ball</span>
+        <img hidden alt="Daba Fantasy FAQ banner"><span>Daba Fantasy FAQ banner</span>
       </div>
     </div>
   </section>
@@ -247,7 +251,7 @@
         <p>Fantasy match outcomes are uncertain. Read the <a href="responsible-gaming.html">Responsible Gaming guide</a> for more information.</p>
       </div>
       <div class="image-slot guide-art" data-image="images/home-disclaimer.webp">
-        <img hidden alt="Question mark beside a cricket ball"><span>Question mark beside a cricket ball</span>
+        <img hidden alt="Daba Fantasy Disclaimer banner"><span>Daba Fantasy Disclaimer banner</span>
       </div>
     </div>
   </section>
